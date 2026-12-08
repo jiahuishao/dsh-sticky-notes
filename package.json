@@ -1,0 +1,41 @@
+{
+  "name": "@local/sticky-notes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sticky notes for DeepSeek Harness: a free-positioning note canvas below the Todo board in the sidebar, with durable storage and a sticky_note agent tool.",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "sticky-notes",
+    "notes"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-0"
+  }
+}

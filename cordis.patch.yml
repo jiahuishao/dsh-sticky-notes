@@ -1,0 +1,6 @@
+# Sticky-notes bundle layer: one Host entry owning the durable note table and
+# the notes JSON API. The browser half ships in the same package and is picked
+# up from `dsh.client` in package.json.
+- insert:
+    - id: sticky-notes
+      name: '@local/sticky-notes'
